@@ -2,6 +2,7 @@
 
 <div align="center">
 
+![CI](https://img.shields.io/github/actions/workflow/status/moggan1337/Sovereign/ci.yml?branch=main&style=for-the-badge)
 ![Sovereign Logo](https://img.shields.io/badge/Sovereign-ZK%20Identity-6366f1?style=for-the-badge)
 ![Rust](https://img.shields.io/badge/Rust-1.70+-dea584?style=for-the-badge&logo=rust)
 ![License](https://img.shields.io/badge/License-MIT%2FApache--2.0-blue?style=for-the-badge)
@@ -11,6 +12,24 @@
 </div>
 
 ---
+
+## 🎬 Demo
+![Sovereign Demo](demo.gif)
+
+*Decentralized identity with zero-knowledge proofs*
+
+## Screenshots
+| Component | Preview |
+|-----------|---------|
+| Identity Dashboard | ![dashboard](screenshots/dashboard.png) |
+| Credential Flow | ![credential](screenshots/credential-flow.png) |
+| ZK Proof | ![zk](screenshots/zk-proof.png) |
+
+## Visual Description
+Identity dashboard shows DIDs with verification status. Credential flow displays issuance and presentation process. ZK proof shows selective disclosure with verification.
+
+---
+
 
 ## Table of Contents
 
